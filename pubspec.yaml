@@ -1,0 +1,42 @@
+name: daily_health_tracker
+description: "Daily Health Tracker - A Flutter app with Google Auth, Graphs, REST API, Lazy Loading, Timer & Animations."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # GetX - State management, routing, dependency injection
+  get: ^4.7.2
+
+  # Google Sign-In
+  google_sign_in: ^6.2.2
+
+  # HTTP client for REST API
+  http: ^1.4.0
+
+  # Charts / Graphs
+  fl_chart: ^0.70.2
+
+  # Cached network image for profile pics
+  cached_network_image: ^3.4.1
+
+  # Shimmer for loading placeholders
+  shimmer: ^3.0.0
+
+  # Intl for date formatting
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
